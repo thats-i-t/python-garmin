@@ -21,6 +21,7 @@ class Garmin:
     def __init__(
         self, email=None, password=None, is_cn=False, prompt_mfa=None
     ):
+        print("This is the local version of the garminconnect package.")
         """Create a new class instance."""
         self.username = email
         self.password = password
@@ -220,6 +221,7 @@ class Garmin:
         return self.garth.connectapi(path, **kwargs)
 
     def download(self, path, **kwargs):
+        self.garth.configure(timeout=200)
         return self.garth.download(path, **kwargs)
 
     def login(self, /, tokenstore: Optional[str] = None):

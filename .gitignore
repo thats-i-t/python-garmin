@@ -119,6 +119,9 @@ ENV/
 env.bak/
 venv.bak/
 
+# Passwords
+*.env
+
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -139,3 +142,10 @@ dmypy.json
 
 # Ignore folder for local testing
 ignore/
+
+# Stuff of Oliver
+_data_downloaded/
+_database_oli/
+_database_jenny/
+_data_tmp/
+.garminconnect_*/
